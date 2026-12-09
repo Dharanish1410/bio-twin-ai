@@ -1,0 +1,12 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+*.env
+*.pt
+*.pth
+*.h5
+backend/uploads/profilePictures/
+node_modules/
+.next/
+dist/
